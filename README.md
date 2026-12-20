@@ -173,14 +173,5 @@ The training loop will:
 4. Evaluate on validation data each epoch
 5. Save weights to `mamba_diffusion_weights.pth`
 
-
-## License
-
-This project is released for academic and research purposes. See [LICENSE](LICENSE) for details.
-
 ---
-
-<p align="center">
-  <sub>Built with 🔬 PyTorch • 🐍 Mamba SSM • 🌍 Seismology</sub>
-</p>
 
